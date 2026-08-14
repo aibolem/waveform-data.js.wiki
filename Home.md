@@ -1,5 +1,7 @@
 [Welcome to the waveform-data.js wiki!](https://github.com/aibolem/waveform-data.js/wiki/Home)
 
+ჩემი რეპოზიტორების ნაწილი ... on physic chemie ski dialect: "трофей возвращаются" ...
+
 
 
 
