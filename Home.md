@@ -2,6 +2,8 @@
 
 ჩემი რეპოზიტორების ნაწილი ... on physic chemie ski dialect: "трофей возвращаются" ...
 
+# lokalt: E:\WEBB_OFFLINE\playground_js_wav
+
 https://aibolem.github.io/waveform-data.js/demo/index.html
 
 <img width="745" height="465" alt="image" src="https://github.com/user-attachments/assets/05cfc495-3b30-43c5-a59a-913e638879c6" />
