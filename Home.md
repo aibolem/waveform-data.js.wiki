@@ -2,7 +2,15 @@
 
 ჩემი რეპოზიტორების ნაწილი ... on physic chemie ski dialect: "трофей возвращаются" ...
 
+https://aibolem.github.io/waveform-data.js/demo/index.html
 
+<img width="745" height="465" alt="image" src="https://github.com/user-attachments/assets/05cfc495-3b30-43c5-a59a-913e638879c6" />
+
+# by d3e:
+
+https://aibolem.github.io/waveform-data.js/demo/d3.html
+
+<img width="689" height="231" alt="image" src="https://github.com/user-attachments/assets/3ce36128-6d29-4f36-b615-dcb2f5e0c3e9" />
 
 
 
